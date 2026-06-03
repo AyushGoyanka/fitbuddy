@@ -1,0 +1,19 @@
+.testimonials {
+  padding: 80px;
+  text-align: center;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  width: 350px;
+  padding: 30px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}

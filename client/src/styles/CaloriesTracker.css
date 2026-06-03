@@ -1,0 +1,125 @@
+.calorie-section {
+
+  margin-top: 100px;
+
+  background: white;
+
+  padding: 50px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.calorie-section h2 {
+
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  font-size: 40px;
+
+  color: #111;
+}
+
+.calorie-inputs {
+
+  display: flex;
+
+  gap: 20px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+}
+
+.calorie-inputs input {
+
+  width: 250px;
+
+  padding: 15px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+.calorie-inputs button {
+
+  padding: 15px 30px;
+
+  border: none;
+
+  background: orange;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.calorie-inputs button:hover {
+
+  background: #ff8800;
+}
+
+.food-list {
+
+  margin-top: 40px;
+}
+
+.food-item {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  background: #f5f5f5;
+
+  padding: 18px;
+
+  border-radius: 8px;
+
+  margin-bottom: 15px;
+
+  font-size: 18px;
+}
+
+.total-calories {
+
+  margin-top: 35px;
+
+  text-align: center;
+
+  font-size: 32px;
+
+  color: orange;
+}
+
+@media screen and (max-width: 768px) {
+
+  .calorie-section {
+
+    padding: 30px 20px;
+  }
+
+  .calorie-section h2 {
+
+    font-size: 32px;
+  }
+
+  .food-item {
+
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,26 @@
+.pricing {
+  padding: 80px;
+  background: #222;
+  color: white;
+  text-align: center;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.price-card {
+  width: 280px;
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.premium {
+  transform: scale(1.05);
+}

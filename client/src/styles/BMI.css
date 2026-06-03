@@ -1,0 +1,20 @@
+.bmi {
+  padding: 80px;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.bmi input {
+  width: 250px;
+  padding: 12px;
+  margin: 10px;
+}
+
+.bmi button {
+  padding: 12px 25px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}

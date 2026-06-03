@@ -1,0 +1,101 @@
+.join-page {
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f5f5f5;
+
+  padding: 60px 20px;
+}
+
+.join-container {
+
+  width: 450px;
+
+  background: white;
+
+  padding: 50px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+  text-align: center;
+}
+
+.join-container h1 {
+
+  font-size: 45px;
+
+  margin-bottom: 10px;
+}
+
+.join-container p {
+
+  color: #666;
+
+  margin-bottom: 35px;
+}
+
+.join-container form {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.join-container input,
+.join-container select {
+
+  padding: 15px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+.join-container button {
+
+  padding: 15px;
+
+  border: none;
+
+  background: orange;
+
+  color: white;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.join-container button:hover {
+
+  background: #ff8800;
+}
+
+@media screen and (max-width: 500px) {
+
+  .join-container {
+
+    width: 100%;
+
+    padding: 30px 20px;
+  }
+
+  .join-container h1 {
+
+    font-size: 35px;
+  }
+}

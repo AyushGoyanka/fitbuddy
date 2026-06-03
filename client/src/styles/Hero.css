@@ -1,0 +1,36 @@
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.overlay h1 {
+  font-size: 70px;
+}
+
+.overlay p {
+  font-size: 25px;
+  margin: 20px 0;
+}
+
+.overlay button {
+  padding: 15px 30px;
+  border: none;
+  background: orange;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+}
